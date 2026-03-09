@@ -1,0 +1,51 @@
+{
+  "$schema": "https://biomejs.dev/schemas/1.8.3/schema.json",
+  "organizeImports": {
+    "enabled": true,
+    "ignore": [
+      "**/node_modules/**",
+      "**/types/__generated__/**"
+    ]
+  },
+  "formatter": {
+    "enabled": true,
+    "formatWithErrors": false,
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineWidth": 80,
+    "ignore": [
+      "**/node_modules/**",
+      "**/types/__generated__/**",
+      "**/dist/**",
+      "**/coverage/**",
+      ".vscode/**",
+      ".github/**",
+      "**/tests/utils/**",
+      "**/tests/fixtures/**",
+      "**/tests/temp-ignored/**"
+    ]
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "recommended": true,
+      "performance": {
+        "noBarrelFile": {
+          "level": "error"
+        }
+      }
+    },
+    "ignore": [
+      "**/node_modules/**",
+      "**/types/__generated__/**",
+      "**/dist/**",
+      "**/coverage/**",
+      ".vscode/**",
+      ".github/**",
+      "**/tests/utils/**",
+      "**/tests/fixtures/**",
+      "**/tests/temp-ignored/**",
+      "**/src/abi/**"
+    ]
+  }
+}

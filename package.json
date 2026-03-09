@@ -1,0 +1,367 @@
+{
+  "name": "@catalogworks/cdk-viem",
+  "version": "1.1.11",
+  "description": "A javascript/typescript SDK for interacting with Catalog related contracts",
+  "type": "module",
+  "exports": {
+    "./abi/catalogcontract": {
+      "types": "./dist/types/src/abi/catalogcontractabi.d.ts",
+      "require": "./dist/cjs/src/abi/catalogcontractabi.js",
+      "import": "./dist/esm/src/abi/catalogcontractabi.js"
+    },
+    "./abi/catalogcosigns": {
+      "types": "./dist/types/src/abi/catalogcosignsabi.d.ts",
+      "require": "./dist/cjs/src/abi/catalogcosignsabi.js",
+      "import": "./dist/esm/src/abi/catalogcosignsabi.js"
+    },
+    "./abi/catalogrelease": {
+      "types": "./dist/types/src/abi/catalogreleaseabi.d.ts",
+      "require": "./dist/cjs/src/abi/catalogreleaseabi.js",
+      "import": "./dist/esm/src/abi/catalogreleaseabi.js"
+    },
+    "./abi/catalogreleasefactory": {
+      "types": "./dist/types/src/abi/catalogreleasefactoryabi.d.ts",
+      "require": "./dist/cjs/src/abi/catalogreleasefactoryabi.js",
+      "import": "./dist/esm/src/abi/catalogreleasefactoryabi.js"
+    },
+    "./abi/asksv11": {
+      "types": "./dist/types/src/abi/asksv11abi.d.ts",
+      "require": "./dist/cjs/src/abi/asksv11abi.js",
+      "import": "./dist/esm/src/abi/asksv11abi.js"
+    },
+    "./abi/offersv1": {
+      "types": "./dist/types/src/abi/offersv1abi.d.ts",
+      "require": "./dist/cjs/src/abi/offersv1abi.js",
+      "import": "./dist/esm/src/abi/offersv1abi.js"
+    },
+    "./abi/coinbasesmartwallet": {
+      "types": "./dist/types/src/abi/coinbasesmartwalletabi.d.ts",
+      "require": "./dist/cjs/src/abi/coinbasesmartwalletabi.js",
+      "import": "./dist/esm/src/abi/coinbasesmartwalletabi.js"
+    },
+    "./abi/splitmain": {
+      "types": "./dist/types/src/abi/splitMainabi.d.ts",
+      "require": "./dist/cjs/src/abi/splitMainabi.js",
+      "import": "./dist/esm/src/abi/splitMainabi.js"
+    },
+    "./abi/usdc": {
+      "types": "./dist/types/src/abi/usdcabi.d.ts",
+      "require": "./dist/cjs/src/abi/usdcabi.js",
+      "import": "./dist/esm/src/abi/usdcabi.js"
+    },
+    "./abi/usdcfixedpricecontroller": {
+      "types": "./dist/types/src/abi/usdcfixedpricecontrollerabi.d.ts",
+      "require": "./dist/cjs/src/abi/usdcfixedpricecontrollerabi.js",
+      "import": "./dist/esm/src/abi/usdcfixedpricecontrollerabi.js"
+    },
+    "./abi/reserveauctionerc20": {
+      "types": "./dist/types/src/abi/reserveAuctionERC20abi.d.ts",
+      "require": "./dist/cjs/src/abi/reserveAuctionERC20abi.js",
+      "import": "./dist/esm/src/abi/reserveAuctionERC20abi.js"
+    },
+    "./abi/reserveauctioneth": {
+      "types": "./dist/types/src/abi/reserveAuctionETHabi.d.ts",
+      "require": "./dist/cjs/src/abi/reserveAuctionETHabi.js",
+      "import": "./dist/esm/src/abi/reserveAuctionETHabi.js"
+    },
+    "./abi/reserveauctionfinderserc20": {
+      "types": "./dist/types/src/abi/reserveAuctionFindersERC20abi.d.ts",
+      "require": "./dist/cjs/src/abi/reserveAuctionFindersERC20abi.js",
+      "import": "./dist/esm/src/abi/reserveAuctionFindersERC20abi.js"
+    },
+    "./abi/reserveauctionfinderseth": {
+      "types": "./dist/types/src/abi/reserveAuctionFindersETHabi.d.ts",
+      "require": "./dist/cjs/src/abi/reserveAuctionFindersETHabi.js",
+      "import": "./dist/esm/src/abi/reserveAuctionFindersETHabi.js"
+    },
+    "./abi/reserveauctionlistingerc20": {
+      "types": "./dist/types/src/abi/reserveAuctionListingERC20abi.d.ts",
+      "require": "./dist/cjs/src/abi/reserveAuctionListingERC20abi.js",
+      "import": "./dist/esm/src/abi/reserveAuctionListingERC20abi.js"
+    },
+    "./abi/reserveauctionlistingeth": {
+      "types": "./dist/types/src/abi/reserveAuctionListingETHabi.d.ts",
+      "require": "./dist/cjs/src/abi/reserveAuctionListingETHabi.js",
+      "import": "./dist/esm/src/abi/reserveAuctionListingETHabi.js"
+    },
+    "./abi/zoraauction": {
+      "types": "./dist/types/src/abi/zoraAuctionHouseabi.d.ts",
+      "require": "./dist/cjs/src/abi/zoraAuctionHouseabi.js",
+      "import": "./dist/esm/src/abi/zoraAuctionHouseabi.js"
+    },
+    "./abi/zoramarket": {
+      "types": "./dist/types/src/abi/zoraMarketabi.d.ts",
+      "require": "./dist/cjs/src/abi/zoraMarketabi.js",
+      "import": "./dist/esm/src/abi/zoraMarketabi.js"
+    },
+    "./abi/zoramedia": {
+      "types": "./dist/types/src/abi/zoraMediaabi.d.ts",
+      "require": "./dist/cjs/src/abi/zoraMediaabi.js",
+      "import": "./dist/esm/src/abi/zoraMediaabi.js"
+    },
+    "./abi/zoramodulemanager": {
+      "types": "./dist/types/src/abi/zoraModuleManagerabi.d.ts",
+      "require": "./dist/cjs/src/abi/zoraModuleManagerabi.js",
+      "import": "./dist/esm/src/abi/zoraModuleManagerabi.js"
+    },
+    "./abi": {
+      "types": "./dist/types/src/abi/index.d.ts",
+      "require": "./dist/cjs/src/abi/index.js",
+      "import": "./dist/esm/src/abi/index.js"
+    },
+    "./abi/*": {
+      "types": "./dist/types/src/abi/*",
+      "require": "./dist/cjs/src/abi/*",
+      "import": "./dist/esm/src/abi/*"
+    },
+    "./lib/*": {
+      "types": "./dist/types/src/lib/*",
+      "require": "./dist/cjs/src/lib/*",
+      "import": "./dist/esm/src/lib/*"
+    },
+    "./types/basetypes": {
+      "types": "./dist/types/src/types/basetypes.d.ts",
+      "require": "./dist/cjs/src/types/basetypes.js",
+      "import": "./dist/esm/src/types/basetypes.js"
+    },
+    "./types/contracttypes": {
+      "types": "./dist/types/src/types/contracttypes.d.ts",
+      "require": "./dist/cjs/src/types/contracttypes.js",
+      "import": "./dist/esm/src/types/contracttypes.js"
+    },
+    "./types/crutiltypes": {
+      "types": "./dist/types/src/types/crutiltypes.d.ts",
+      "require": "./dist/cjs/src/types/crutiltypes.js",
+      "import": "./dist/esm/src/types/crutiltypes.js"
+    },
+    "./types/cosignutiltypes": {
+      "types": "./dist/types/src/types/cosignutiltypes.d.ts",
+      "require": "./dist/cjs/src/types/cosignutiltypes.js",
+      "import": "./dist/esm/src/types/cosignutiltypes.js"
+    },
+    "./addresses": {
+      "types": "./dist/types/src/addresses.d.ts",
+      "require": "./dist/cjs/src/addresses.js",
+      "import": "./dist/esm/src/addresses.js"
+    },
+    "./catalog": {
+      "types": "./dist/types/src/catalog.d.ts",
+      "require": "./dist/cjs/src/catalog.js",
+      "import": "./dist/esm/src/catalog.js"
+    },
+    "./catalogcosigns": {
+      "types": "./dist/types/src/catalogcosigns.d.ts",
+      "require": "./dist/cjs/src/catalogcosigns.js",
+      "import": "./dist/esm/src/catalogcosigns.js"
+    },
+    "./generator": {
+      "types": "./dist/types/src/generator.d.ts",
+      "require": "./dist/cjs/src/generator.js",
+      "import": "./dist/esm/src/generator.js"
+    },
+    "./metadata": {
+      "types": "./dist/types/src/metadata.d.ts",
+      "require": "./dist/cjs/src/metadata.js",
+      "import": "./dist/esm/src/metadata.js"
+    },
+    "./parser": {
+      "types": "./dist/types/src/parser.d.ts",
+      "require": "./dist/cjs/src/parser.js",
+      "import": "./dist/esm/src/parser.js"
+    },
+    "./utils": {
+      "types": "./dist/types/src/utils.d.ts",
+      "require": "./dist/cjs/src/utils.js",
+      "import": "./dist/esm/src/utils.js"
+    },
+    "./validator": {
+      "types": "./dist/types/src/validator.d.ts",
+      "require": "./dist/cjs/src/validator.js",
+      "import": "./dist/esm/src/validator.js"
+    },
+    "./versions": {
+      "types": "./dist/types/src/versions.d.ts",
+      "require": "./dist/cjs/src/versions.js",
+      "import": "./dist/esm/src/versions.js"
+    },
+    "./types": {
+      "types": "./dist/types/src/types.d.ts",
+      "require": "./dist/cjs/src/types.js",
+      "import": "./dist/esm/src/types.js"
+    },
+    "./merkleutils": {
+      "types": "./dist/types/src/merkleutils.d.ts",
+      "require": "./dist/cjs/src/merkleutils.js",
+      "import": "./dist/esm/src/merkleutils.js"
+    },
+    "./crutils": {
+      "types": "./dist/types/src/crutils.d.ts",
+      "require": "./dist/cjs/src/crutils.js",
+      "import": "./dist/esm/src/crutils.js"
+    },
+    "./cosignutils": {
+      "types": "./dist/types/src/cosignutils.d.ts",
+      "require": "./dist/cjs/src/cosignutils.js",
+      "import": "./dist/esm/src/cosignutils.js"
+    },
+    "./utils/crutils": {
+      "types": "./dist/types/src/crutils.d.ts",
+      "require": "./dist/cjs/src/crutils.js",
+      "import": "./dist/esm/src/crutils.js"
+    },
+    "./utils/cosignutils": {
+      "types": "./dist/types/src/cosignutils.d.ts",
+      "require": "./dist/cjs/src/cosignutils.js",
+      "import": "./dist/esm/src/cosignutils.js"
+    },
+    "./utils/merkleutils": {
+      "types": "./dist/types/src/merkleutils.d.ts",
+      "require": "./dist/cjs/src/merkleutils.js",
+      "import": "./dist/esm/src/merkleutils.js"
+    },
+    "./usdcfixedpricecontroller": {
+      "types": "./dist/types/src/usdcfixedpricecontroller.d.ts",
+      "require": "./dist/cjs/src/usdcfixedpricecontroller.js",
+      "import": "./dist/esm/src/usdcfixedpricecontroller.js"
+    },
+    "./catalogreleasefactory": {
+      "types": "./dist/types/src/catalogreleasefactory.d.ts",
+      "require": "./dist/cjs/src/catalogreleasefactory.js",
+      "import": "./dist/esm/src/catalogreleasefactory.js"
+    },
+    "./catalogrelease": {
+      "types": "./dist/types/src/catalogrelease.d.ts",
+      "require": "./dist/cjs/src/catalogrelease.js",
+      "import": "./dist/esm/src/catalogrelease.js"
+    },
+    "./offersv1": {
+      "types": "./dist/types/src/offersv1.d.ts",
+      "require": "./dist/cjs/src/offersv1.js",
+      "import": "./dist/esm/src/offersv1.js"
+    },
+    "./reserveAuctionERC20": {
+      "types": "./dist/types/src/reserveAuctionERC20.d.ts",
+      "require": "./dist/cjs/src/reserveAuctionERC20.js",
+      "import": "./dist/esm/src/reserveAuctionERC20.js"
+    },
+    "./reserveAuctionETH": {
+      "types": "./dist/types/src/reserveAuctionETH.d.ts",
+      "require": "./dist/cjs/src/reserveAuctionETH.js",
+      "import": "./dist/esm/src/reserveAuctionETH.js"
+    },
+    "./reserveAuctionFindersERC20": {
+      "types": "./dist/types/src/reserveAuctionFindersERC20.d.ts",
+      "require": "./dist/cjs/src/reserveAuctionFindersERC20.js",
+      "import": "./dist/esm/src/reserveAuctionFindersERC20.js"
+    },
+    "./reserveAuctionFindersETH": {
+      "types": "./dist/types/src/reserveAuctionFindersETH.d.ts",
+      "require": "./dist/cjs/src/reserveAuctionFindersETH.js",
+      "import": "./dist/esm/src/reserveAuctionFindersETH.js"
+    },
+    "./reserveAuctionListingERC20": {
+      "types": "./dist/types/src/reserveAuctionListingERC20.d.ts",
+      "require": "./dist/cjs/src/reserveAuctionListingERC20.js",
+      "import": "./dist/esm/src/reserveAuctionListingERC20.js"
+    },
+    "./reserveAuctionListingETH": {
+      "types": "./dist/types/src/reserveAuctionListingETH.d.ts",
+      "require": "./dist/cjs/src/reserveAuctionListingETH.js",
+      "import": "./dist/esm/src/reserveAuctionListingETH.js"
+    },
+    "./splits": {
+      "types": "./dist/types/src/splits.d.ts",
+      "require": "./dist/cjs/src/splits.js",
+      "import": "./dist/esm/src/splits.js"
+    },
+    "./zoraAuctionHouse": {
+      "types": "./dist/types/src/zoraAuctionHouse.d.ts",
+      "require": "./dist/cjs/src/zoraAuctionHouse.js",
+      "import": "./dist/esm/src/zoraAuctionHouse.js"
+    },
+    "./zoramedia": {
+      "types": "./dist/types/src/zoramedia.d.ts",
+      "require": "./dist/cjs/src/zoramedia.js",
+      "import": "./dist/esm/src/zoramedia.js"
+    },
+    "./zoramodulemanager": {
+      "types": "./dist/types/src/zoramodulemanager.d.ts",
+      "require": "./dist/cjs/src/zoramodulemanager.js",
+      "import": "./dist/esm/src/zoramodulemanager.js"
+    },
+    "./paymaster": {
+      "types": "./dist/types/src/paymaster.d.ts",
+      "require": "./dist/cjs/src/paymaster.js",
+      "import": "./dist/esm/src/paymaster.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist"
+  ],
+  "author": "@catalogworks",
+  "license": "MIT",
+  "scripts": {
+    "lint": "biome check .",
+    "lint:fix": "biome check . --write",
+    "lint:unsafe": "biome check --apply-unsafe .",
+    "format": "biome format . --write",
+    "format:check": "biome format .",
+    "test:base-sepolia": "TEST_SUITE=base-sepolia doppler run -- vitest",
+    "test:eth-mainnet": "TEST_SUITE=eth-mainnet doppler run -- vitest",
+    "test:dev": "doppler run -- vitest dev ",
+    "test:ui": "doppler run -- vitest dev --ui",
+    "test:ci": "CI=true vitest run --no-cache",
+    "test:base-sepolia:ci": "CI=true TEST_SUITE=base-sepolia vitest run",
+    "test:eth-mainnet:ci": "CI=true TEST_SUITE=eth-mainnet vitest run",
+    "clean": "rm -rf dist",
+    "build": "pnpm run clean && pnpm run build:esm && pnpm run build:cjs && pnpm run build:types",
+    "build:types": "tsc --module esnext --declarationDir ./dist/types --emitDeclarationOnly --declaration --declarationMap",
+    "build:esm": "tsc --module esnext --outDir dist/esm/ && mkdir -p dist/esm/src/schemas/types/mnft/ && cp src/schemas/types/mnft/20220222.d.ts dist/esm/src/schemas/types/mnft/ && mkdir -p dist/esm/src/schemas/types/catalog/ && cp src/schemas/types/catalog/*.d.ts dist/esm/src/schemas/types/catalog/ && touch dist/esm/package.json && node scripts/prebuildPackageJSONEsm.js",
+    "build:cjs": "tsc --module commonjs --outDir dist/cjs/ && mkdir -p dist/cjs/src/schemas/types/mnft/ && cp src/schemas/types/mnft/20220222.d.ts dist/cjs/src/schemas/types/mnft/ && mkdir -p dist/cjs/src/schemas/types/catalog/ && cp src/schemas/types/catalog/*.d.ts dist/cjs/src/schemas/types/catalog/ && touch dist/cjs/package.json && node scripts/prebuildPackageJSONCjs.js",
+    "prepublish": "pnpm build",
+    "coverage": "vitest --coverage",
+    "gen:schema": "json2ts -i src/schemas/ -o src/schemas/types/",
+    "docs": "typedoc"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "1.8.3",
+    "@types/node": "^20.14.10",
+    "@viem/anvil": "^0.0.10",
+    "@vitest/ui": "^1.6.0",
+    "axios": "^1.7.2",
+    "dotenv": "^10.0.0",
+    "json-schema-to-typescript": "^10.1.5",
+    "prool": "^0.0.15",
+    "ts-node": "^10.9.2",
+    "typedoc": "^0.26.4",
+    "typedoc-plugin-markdown": "^4.2.0",
+    "typescript": "^5.5.3",
+    "vite": "^5.3.3",
+    "vitest": "^1.6.0"
+  },
+  "dependencies": {
+    "@noble/hashes": "^1.4.0",
+    "ajv": "^8.16.0",
+    "ajv-formats": "^3.0.1",
+    "merkletreejs": "0.4.0",
+    "tiny-invariant": "^1.3.3",
+    "tiny-warning": "^1.0.3",
+    "viem": "^2.31.6"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/catalogworks/cdk-viem.git"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "packageManager": "pnpm@9.1.0"
+}
